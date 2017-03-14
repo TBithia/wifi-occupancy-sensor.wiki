@@ -11,3 +11,12 @@ DHCPd was the next logical choice. Purpose-built, tried and true. While I'm abso
 Dnsmasq, while not purpose-built for DHCP, is a perfectly capable server and has a simple to parse leases file. Dnsmasq's leases file is a simple table with one lease entry per line with whitespace-delimited values. Easy.
 
 So for the simple reason of convenience, Dnsmasq is the DHCP server of choice for this project. 
+
+Resources for Dnsmasq:
+* https://wiki.debian.org/HowTo/dnsmasq
+* https://wiki.gentoo.org/wiki/Dnsmasq
+* http://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2005q1/000143.html
+* https://github.com/Illizian/dnsmasq-leases
+
+Also, for DHCPd:
+* https://www.npmjs.com/package/dhcpd-leases
