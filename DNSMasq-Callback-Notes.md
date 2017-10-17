@@ -40,13 +40,21 @@
 
 # Environment Variables
 `DNSMASQ_DOMAIN` - If the fully-qualified domain name of the host is known, this is set to the domain part. (Note that the hostname passed to the script as an argument is never fully-qualified.)
+
 `DNSMASQ_SUPPLIED_HOSTNAME` - If the client provides a hostname, 
+
 `DNSMASQ_LEASE_EXPIRES` - The time of lease expiry is stored in 
+
 `DNSMASQ_TIME_REMAINING` - The number of seconds until lease expiry is always stored in 
+
 `DNSMASQ_OLD_HOSTNAME` - If a lease used to have a hostname, which is removed, an "old" event is generated with the new state of the lease, ie no name, and the former name is provided in the environment variable 
+
 `DNSMASQ_INTERFACE` - Stores the name of the interface on which the request arrived; this is not set for "old" actions when dnsmasq restarts.
+
 `DNSMASQ_RELAY_ADDRESS` - Is set if the client used a DHCP relay to contact dnsmasq and the IP address of the relay is known.
+
 `DNSMASQ_TAGS` - Contains all the tags set during the DHCP transaction, separated by spaces.
+
 `DNSMASQ_REQUESTED_OPTIONS` - A string containing the decimal values in the Parameter Request List option, comma separated, if the parameter request list option is provided by the client.
 
 
