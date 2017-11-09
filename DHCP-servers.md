@@ -14,6 +14,8 @@ So for the simple reason of convenience, Dnsmasq is the DHCP server of choice fo
 
 The Dnsmasq leases file is normally found at `/var/lib/misc/dnsmasq.leases`.
 
+Command to run dnsmasq for testing: `dnsmasq -d -i <interface> --dhcp-range=<start_ip>,<end_ip>,5m`
+
 Resources for Dnsmasq:
 * https://wiki.debian.org/HowTo/dnsmasq
 * https://wiki.gentoo.org/wiki/Dnsmasq
