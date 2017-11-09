@@ -12,6 +12,8 @@ Dnsmasq, while not purpose-built for DHCP, is a perfectly capable server and has
 
 So for the simple reason of convenience, Dnsmasq is the DHCP server of choice for this project. 
 
+The Dnsmasq leases file is normally found at `/var/lib/misc/dnsmasq.leases`.
+
 Resources for Dnsmasq:
 * https://wiki.debian.org/HowTo/dnsmasq
 * https://wiki.gentoo.org/wiki/Dnsmasq
