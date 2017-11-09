@@ -21,6 +21,7 @@ Resources for Dnsmasq:
 * https://wiki.gentoo.org/wiki/Dnsmasq
 * http://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2005q1/000143.html
 * https://github.com/Illizian/dnsmasq-leases
+* http://lists.thekelleys.org.uk/pipermail/dnsmasq-discuss/2016q2/010595.html
 
 Also, for DHCPd:
 * https://www.npmjs.com/package/dhcpd-leases
