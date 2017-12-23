@@ -1,3 +1,11 @@
+# Using DNSMasq Callback
+
+`dnsmasq ... --dhcp-script=/path/to/callback_script.py` --dhcp-scriptuser <username>`
+
+If `--dhcp-scriptuser` is not specified, the default is to run as root.
+
+There is also a `--dhcp-luascript` variant, which is probably worth looking into for better performance.
+
 # Actions
 
 ## add
